@@ -1,0 +1,263 @@
+html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>PAGINA — Rede Social Literária</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',system-ui,sans-serif}
+body{background:#0b0f0d;color:#f1f5f9;min-height:100vh}
+.hide{display:none!important}
+.btn-neon{background:#10e866;color:#05140a;border:none;padding:11px 20px;border-radius:8px;font-weight:800;cursor:pointer;box-shadow:0 0 12px rgba(16,232,102,.3)}
+.btn-dark{background:#111815;color:#fff;border:1px solid #10e866;padding:11px 20px;border-radius:8px;font-weight:700;cursor:pointer}
+.light-bg{background:#f4f6f8;color:#111827;min-height:100vh}
+.top-light{display:flex;justify-content:space-between;padding:18px 32px;background:#fff;border-bottom:1px solid #e5e7eb;font-weight:800}
+.box-light{max-width:460px;margin:48px auto;background:#fff;padding:32px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.07);border:1px solid #e5e7eb}
+.inp-l{width:100%;padding:10px;border:1px solid #d1d5db;border-radius:8px;margin:6px 0 14px}
+.rule-box{background:#ecfdf5;border:1px solid #6ee7b7;padding:14px;border-radius:10px;margin-bottom:14px;font-size:.9rem;color:#064e3b}
+.dark-wrap{max-width:920px;margin:30px auto;background:#0f1613;border:1px solid #1f3329;border-radius:16px;padding:28px}
+.inp-d{width:100%;background:#090d0b;border:1px solid #263d31;color:#fff;padding:10px;border-radius:8px;margin:6px 0 14px}
+.swatches{display:flex;gap:10px;margin:10px 0 20px;flex-wrap:wrap}
+.sw{width:38px;height:38px;border-radius:8px;cursor:pointer;border:2px solid #fff}
+.nav-top{background:#000;color:#fff;padding:12px 24px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1f2937;flex-wrap:wrap;gap:10px}
+.nav-links{display:flex;gap:14px;flex-wrap:wrap}
+.nav-links button{background:none;border:none;color:#9ca3af;font-weight:600;cursor:pointer;font-size:.95rem}
+.nav-links button.act,.nav-links button:hover{color:#10e866}
+.feed-grid{display:grid;grid-template-columns:240px 1fr 240px;gap:18px;max-width:1240px;margin:20px auto;padding:0 16px}
+@media(max-width:900px){.feed-grid{grid-template-columns:1fr}}
+.card-d{background:#121916;border:1px solid #1f2e27;border-radius:12px;padding:16px;margin-bottom:16px}
+.side-btn{width:100%;text-align:left;background:none;border:none;color:#cbd5e1;padding:10px;border-radius:8px;cursor:pointer;margin-bottom:4px;font-weight:600}
+.side-btn.act,.side-btn:hover{background:#163023;color:#10e866}
+.card-w{background:#fff;color:#111827;border:1px solid #e5e7eb;border-radius:12px;padding:20px;margin-bottom:16px}
+.ed-paper{background:#fff;color:#111827;max-width:780px;margin:20px auto;padding:40px;border-radius:8px;min-height:420px;box-shadow:0 4px 20px rgba(0,0,0,.08);outline:none;line-height:1.7}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.track{background:#1e293b;padding:10px;border-radius:8px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.wave{height:24px;flex:1;margin:0 12px;border-radius:4px;background:repeating-linear-gradient(90deg,#10e866 0 4px,transparent 4px 8px)}
+.coin-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:16px 0}
+.coin-b{border:1px solid #d1d5db;border-radius:10px;padding:14px;text-align:center;background:#f9fafb}
+</style>
+</head>
+<body>
+<!-- TELA 1: BOAS-VINDAS -->
+<section id="s1" class="light-bg">
+  <div class="top-light"><span>PAGINA</span><span style="color:#6b7280;font-size:.85rem">Sobre • Termos de Uso</span></div>
+  <div style="text-align:center;padding-top:36px"><h1>BEM-VINDO À PLATAFORMA <span style="color:#059669">PAGINA</span></h1><p style="color:#4b5563;margin-top:6px">A rede social literária de leitores e escritores</p></div>
+  <div class="box-light">
+    <label>Nome</label><input id="in-nome" class="inp-l" placeholder="Nome">
+    <label>Sobrenome</label><input id="in-sob" class="inp-l" placeholder="Sobrenome">
+    <label>Estado</label><input id="in-est" class="inp-l" placeholder="Estado">
+    <label>Cidade</label><input id="in-cid" class="inp-l" placeholder="Cidade">
+    <button class="btn-dark" style="width:100%" onclick="go('s2')">ENTRAR</button>
+  </div>
+</section>
+
+<!-- TELA 2: FILOSOFIA E REGRAS -->
+<section id="s2" class="light-bg hide">
+  <div class="top-light"><span>PAGINA</span><span style="font-size:.8rem;color:#059669">PASSO 1 DE 2 • REGRAS DA COMUNIDADE</span></div>
+  <div class="box-light" style="max-width:560px">
+    <h2 style="text-align:center;margin-bottom:6px">FILOSOFIA E REGRAS DA PAGINA</h2>
+    <p style="text-align:center;color:#6b7280;margin-bottom:18px">Leia para desbloquear e criar seu perfil</p>
+    <div class="rule-box"><b>1. Cultura Acima do Dinheiro</b><br>A PAGINA é dedicada à leitura, diversão e socialização genuína. Nossa economia é baseada exclusivamente nas moedas e cédulas 'K' fictícias.</div>
+    <div class="rule-box"><b>2. Consequência por Uso de Dinheiro Real</b><br>O uso de dinheiro real é proibido. Transações financeiras resultam em suspensão progressiva (3, 7, 15 e 30 dias).</div>
+    <label style="display:flex;gap:8px;margin:14px 0;font-size:.9rem"><input type="checkbox" id="chk-regra" checked> Li e concordo com a filosofia e regras da PAGINA</label>
+    <button class="btn-dark" style="width:100%" onclick="go('s3')">DESBLOQUEAR E CRIAR PERFIL</button>
+  </div>
+</section>
+
+<!-- TELA 3: CRIAR PERFIL -->
+<section id="s3" class="hide" style="padding:20px">
+  <div style="display:flex;justify-content:space-between;max-width:920px;margin:auto;color:#10e866;font-weight:800"><span>PAGINA</span><span>PASSO 2 DE 2 • CRIAR PERFIL</span></div>
+  <div class="dark-wrap">
+    <h2>CRIAR E PERSONALIZAR SEU PERFIL</h2>
+    <p style="color:#9ca3af;margin-bottom:18px">Configure sua identidade literária na PAGINA</p>
+    <label>Nome do Perfil</label><input id="in-user" class="inp-d" placeholder="@seu_nome_literario">
+    <label>Frase curta (opcional)</label><input id="in-bio" class="inp-d" placeholder="Uma frase que define você ou seu estilo de escrita...">
+    <label>Cor de Fundo do Perfil (Em Destaque)</label>
+    <div class="swatches">
+      <div class="sw" style="background:#10e866" onclick="setTheme('#10e866')"></div>
+      <div class="sw" style="background:#f43f5e" onclick="setTheme('#f43f5e')"></div>
+      <div class="sw" style="background:#06b6d4" onclick="setTheme('#06b6d4')"></div>
+      <div class="sw" style="background:#eab308" onclick="setTheme('#eab308')"></div>
+      <div class="sw" style="background:#a855f7" onclick="setTheme('#a855f7')"></div>
+    </div>
+    <button class="btn-neon" onclick="enterMain()">SALVAR E ENTRAR NA PAGINA</button>
+  </div>
+</section>html
+<div id="main-app" class="hide">
+  <div class="nav-top">
+    <strong style="font-size:1.3rem;letter-spacing:2px;cursor:pointer" onclick="go('s1')">PAGINA</strong>
+    <div class="nav-links">
+      <button class="act" onclick="tab('t-feed',this)">Início</button>
+      <button onclick="tab('t-txt',this)">Textos</button>
+      <button onclick="tab('t-vid',this)">Vídeos & Áudio</button>
+      <button onclick="tab('t-mus',this)">Estúdio de Trilha</button>
+      <button onclick="tab('t-img',this)">Estúdio Visual IA</button>
+      <button onclick="tab('t-k',this)">Carteira K</button>
+    </div>
+    <button class="btn-neon" style="padding:6px 14px;font-size:.85rem" onclick="tab('t-k',null)">Saldo: <span id="k-val">14.850</span> K</button>
+  </div>
+
+  <div id="t-feed" class="pg">
+    <div class="feed-grid">
+      <div>
+        <div class="card-d" id="prof-card" style="border-top:4px solid #10e866">
+          <h3 id="u-disp">@escritor_neon</h3>
+          <p id="b-disp" style="color:#9ca3af;font-size:.85rem;margin:6px 0 12px">Nível 11 • Imortal Neon • 160++ K</p>
+          <div style="display:flex;justify-content:space-between;font-size:.8rem;color:#9ca3af"><span>Seguindo: <b>1.240</b></span><span>Seguidores: <b>8.4K</b></span></div>
+        </div>
+        <div class="card-d">
+          <h4 style="color:#10e866;margin-bottom:8px">🎵 Trilhas Sonoras</h4>
+          <p style="font-size:.85rem;color:#cbd5e1;margin-bottom:10px">Ecos do Cosmos • Sci-Fi Ambient</p>
+          <button class="btn-neon" style="width:100%;font-size:.8rem" onclick="tab('t-mus',null)">Enviar Trilha Sonora</button>
+        </div>
+      </div>
+
+      <div>
+        <div class="card-d">
+          <input id="quick-in" class="inp-d" placeholder="O que está pensando, escritor?">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span style="font-size:.85rem;color:#9ca3af">✍️ Texto • 🖼️ Imagem • 🎙️ Áudio/Trilha</span>
+            <button class="btn-neon" style="padding:7px 14px" onclick="quickPub()">Publicar</button>
+          </div>
+        </div>
+        <div id="feed-posts">
+          <div class="card-d">
+            <div style="display:flex;justify-content:space-between;margin-bottom:8px"><strong>Elena Vance <span style="color:#10e866;font-size:.8rem">• Ficção Científica</span></strong><span style="color:#6b7280;font-size:.8rem">Há 2 horas</span></div>
+            <p style="line-height:1.6;margin-bottom:12px">A última transmissão de Kepler-452b não era ruído. Era uma canção fúnebre... Capítulo 4 de 'Além do Horizonte Cósmico' disponível agora na PAGINA.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <button class="btn-dark" style="padding:5px 10px;font-size:.8rem" onclick="addK(1)">👍 +128 Gostaram</button>
+              <button class="btn-dark" style="padding:5px 10px;font-size:.8rem;border-color:#374151">👎 -4 Discordaram</button>
+              <button class="btn-neon" style="padding:5px 10px;font-size:.8rem" onclick="addK(5)">🪙 Recompensar K</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-d">
+        <h4 style="color:#9ca3af;font-size:.8rem;margin-bottom:10px">NAVEGAÇÃO E CRIAÇÃO</h4>
+        <button class="side-btn act" onclick="tab('t-feed',null)">🏠 Início</button>
+        <button class="side-btn" onclick="tab('t-txt',null)">📝 Posts & Artigos</button>
+        <button class="side-btn" onclick="tab('t-vid',null)">🎬 Vídeos & Podcasts</button>
+        <button class="side-btn" onclick="tab('t-mus',null)">🎵 Trilhas Sonoras</button>
+        <button class="side-btn" onclick="tab('t-img',null)">🌌 Estúdio Visual IA</button>
+        <button class="side-btn" onclick="tab('t-k',null)">🪙 Carteira K</button>
+      </div>
+    </div>
+  </div>html
+  <div id="t-txt" class="pg light-bg hide" style="padding:20px">
+    <div style="max-width:780px;margin:auto;background:#fff;padding:12px;border-radius:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;border:1px solid #e5e7eb">
+      <button class="inp-l" style="width:auto;margin:0" onclick="document.execCommand('bold')"><b>B</b></button>
+      <button class="inp-l" style="width:auto;margin:0" onclick="document.execCommand('italic')"><i>I</i></button>
+      <button class="inp-l" style="width:auto;margin:0" onclick="document.execCommand('underline')"><u>U</u></button>
+      <label style="font-size:.8rem">Texto <input type="color" onchange="document.execCommand('foreColor',false,this.value)"></label>
+      <label style="font-size:.8rem">Destaque <input type="color" value="#fef08a" onchange="document.execCommand('hiliteColor',false,this.value)"></label>
+      <label style="font-size:.8rem">Página <select onchange="document.getElementById('paper').style.background=this.value"><option value="#ffffff">Branco</option><option value="#fefce8">Creme</option><option value="#f1f5f9">Cinza</option></select></label>
+      <button class="btn-dark" style="margin-left:auto" onclick="pubArticle()">Publicar Texto (+10 K)</button>
+    </div>
+    <div id="paper" class="ed-paper" contenteditable="true"><h2>O Último Farol da Costa de Prata</h2><p style="color:#6b7280;margin-bottom:16px">Escreva seu capítulo ou artigo aqui...</p></div>
+  </div>
+
+  <div id="t-vid" class="pg light-bg hide" style="padding:24px">
+    <div style="max-width:1000px;margin:auto">
+      <h2 style="margin-bottom:16px">Vídeos, Podcasts, Audiobooks & Trilhas</h2>
+      <div class="grid-cards">
+        <div class="card-w"><h4>🎬 Documentário: A Literatura Oculta</h4><p style="color:#6b7280;font-size:.85rem;margin:8px 0">Por Clara Mendes • 18:45 HD</p><button class="btn-dark" onclick="addK(2)">🪙 Apoiar com K</button></div>
+        <div class="card-w"><h4>🎙️ Entre Linhas e Cafés — Ep. 14</h4><p style="color:#6b7280;font-size:.85rem;margin:8px 0">Podcast • Rodrigo Alves • 45:00</p><button class="btn-dark" onclick="addK(2)">🪙 Apoiar com K</button></div>
+        <div class="card-w"><h4>🎧 Audiolivro: Memórias Póstumas</h4><p style="color:#6b7280;font-size:.85rem;margin:8px 0">Narrado por Helena Vieira • Cap. 3</p><button class="btn-dark" onclick="addK(2)">🪙 Apoiar com K</button></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="t-mus" class="pg light-bg hide" style="padding:24px">
+    <div style="max-width:960px;margin:auto" class="card-w">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+        <h3>🎵 Estúdio de Trilha IA — Noite de Neblina (85 BPM)</h3>
+        <button class="btn-dark" onclick="alert('Trilha salva!');addK(5)">Salvar Trilha (+5 K)</button>
+      </div>
+      <div class="track"><strong style="color:#fff">Voz & Letra (IA)</strong><div class="wave"></div><span style="color:#9ca3af">02:14</span></div>
+      <div class="track"><strong style="color:#fff">Piano Principal</strong><div class="wave" style="background:repeating-linear-gradient(90deg,#38bdf8 0 4px,transparent 4px 8px)"></div><span style="color:#9ca3af">04:30</span></div>
+      <div class="track"><strong style="color:#fff">Violoncelo & Chuva</strong><div class="wave" style="background:repeating-linear-gradient(90deg,#a855f7 0 4px,transparent 4px 8px)"></div><span style="color:#9ca3af">04:30</span></div>
+    </div>
+  </div>
+
+  <div id="t-img" class="pg light-bg hide" style="padding:24px">
+    <div style="max-width:960px;margin:auto" class="card-w">
+      <h3>🌌 Estúdio Visual IA — Criação de Mundo & Seres</h3>
+      <textarea id="ai-prompt" class="inp-l" rows="3" placeholder="Descreva o mundo, criatura ou cena..."></textarea>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button class="btn-dark" onclick="genVisual()">✨ Gerar Visual / Vídeo (-1 K)</button>
+        <button class="btn-neon" onclick="tab('t-feed',null)">Anexar à Obra</button>
+      </div>
+      <div id="ai-res" style="margin-top:16px;padding:24px;border-radius:12px;background:linear-gradient(135deg,#0f172a,#1e1b4b,#064e3b);color:#fff;text-align:center">
+        <h4>Visual Gerado #428 • Escala Colossal • 16:9 • 4K</h4>
+        <p style="color:#a7f3d0;margin-top:6px">Pronto para transformar em animação ou anexar ao seu capítulo.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="t-k" class="pg light-bg hide" style="padding:24px">
+    <div style="max-width:960px;margin:auto">
+      <div style="background:#111;color:#fff;padding:24px;border-radius:14px;margin-bottom:20px">
+        <span style="color:#9ca3af;font-size:.9rem">Total de Pontos K Acumulados</span>
+        <h1 style="font-size:2.6rem;color:#10e866;margin:6px 0"><span id="k-big">14.850</span> K</h1>
+        <span style="font-size:.85rem;color:#9ca3af">+2.400 K pontos ganhos na comunidade este mês (100% gratuito)</span>
+      </div>
+      <div class="card-w">
+        <h3>Coleção de Moedas & Cédulas K Recebidas</h3>
+        <div class="coin-row">
+          <div class="coin-b"><strong style="color:#059669">🪙 Moeda 1 K</strong><p style="font-size:.8rem;color:#6b7280">Edição Avelã Neon</p></div>
+          <div class="coin-b"><strong style="color:#be123c">🪙 Moeda 5 K</strong><p style="font-size:.8rem;color:#6b7280">Apoio Destacado</p></div>
+          <div class="coin-b"><strong style="color:#b45309">🪙 Moeda 10 K</strong><p style="font-size:.8rem;color:#6b7280">Grande Benfeitor</p></div>
+          <div class="coin-b"><strong style="color:#374151">💵 Cédula 100 K</strong><p style="font-size:.8rem;color:#6b7280">Colecionável</p></div>
+          <div class="coin-b"><strong style="color:#7e22ce">💵 Cédula 500 K</strong><p style="font-size:.8rem;color:#6b7280">Criador Especial</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+let pts=14850,user="@escritor_neon",bio="Nível 11 • Imortal Neon • 160++ K";
+function go(id){['s1','s2','s3','main-app'].forEach(x=>document.getElementById(x).classList.add('hide'));document.getElementById(id).classList.remove('hide')}
+function setTheme(c){document.getElementById('prof-card').style.borderTopColor=c}
+function enterMain(){
+  let u=document.getElementById('in-user').value.trim(),b=document.getElementById('in-bio').value.trim();
+  if(u)user=u.startsWith('@')?u:'@'+u;
+  if(b)bio=b;
+  document.getElementById('u-disp').innerText=user;
+  document.getElementById('b-disp').innerText=bio;
+  go('main-app');
+}
+function tab(id,btn){
+  document.querySelectorAll('.pg').forEach(p=>p.classList.add('hide'));
+  document.getElementById(id).classList.remove('hide');
+  if(btn){document.querySelectorAll('.nav-links button').forEach(b=>b.classList.remove('act'));btn.classList.add('act')}
+}
+function addK(n){pts+=n;document.getElementById('k-val').innerText=pts.toLocaleString('pt-BR');document.getElementById('k-big').innerText=pts.toLocaleString('pt-BR')}
+function quickPub(){
+  let t=document.getElementById('quick-in').value.trim();if(!t)return;
+  let d=document.createElement('div');d.className='card-d';
+  let h=document.createElement('div');h.style='display:flex;justify-content:space-between;margin-bottom:8px';
+  h.innerHTML='<strong>'+user+'</strong><span style="color:#6b7280;font-size:.8rem">Agora</span>';
+  let p=document.createElement('p');p.innerText=t;
+  d.append(h,p);document.getElementById('feed-posts').prepend(d);
+  document.getElementById('quick-in').value='';addK(2);
+}
+function pubArticle(){
+  let t=document.getElementById('paper').innerHTML;
+  let d=document.createElement('div');d.className='card-d';
+  let h=document.createElement('div');h.style='margin-bottom:8px;color:#10e866;font-weight:bold';
+  h.innerText=user+' • Artigo Publicado';
+  let b=document.createElement('div');b.style='background:#fff;color:#111;padding:14px;border-radius:8px';b.innerHTML=t;
+  d.append(h,b);document.getElementById('feed-posts').prepend(d);addK(10);tab('t-feed',null);
+}
+function genVisual(){
+  let p=document.getElementById('ai-prompt').value.trim()||"Mundo alienígena bioluminescente em 4K";
+  let r=document.getElementById('ai-res');r.innerHTML='';
+  let h=document.createElement('h4');h.innerText='✨ Cena Gerada com Sucesso';
+  let tx=document.createElement('p');tx.style='color:#a7f3d0;margin-top:6px';tx.innerText=p;
+  r.append(h,tx);addK(-1);
+}
+</script>
+</body>
+</html>
